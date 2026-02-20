@@ -1,2 +1,1 @@
-# python-learning
-Python for Data Science journey - applying data analytics to agricultural problems in Africa.
+Hi,l'm khanyiso.Agricultural Engineering student in Zimbabwe teaching myself Python for Data Science. My goal is to apply data science and machine learning to solve African agricultural challenges and build generational wealth for my community through technology. This repository documents that journey from day one.
